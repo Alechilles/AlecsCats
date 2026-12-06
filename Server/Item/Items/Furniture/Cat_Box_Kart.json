@@ -28,7 +28,8 @@
                     "Y": 1,
                     "Z": 0.3
                   },
-                  "Controller": "Minecart"
+                  "Controller": "Minecart",
+                  "MovementControllerType": "Minecart"
                 }
               ]
             }
