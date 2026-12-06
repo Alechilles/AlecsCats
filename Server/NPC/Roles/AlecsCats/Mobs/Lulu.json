@@ -21,6 +21,7 @@
       2
     ],
     "ThreatenAnimation": "Threaten",
+    "FlinchAnimation": "Hurt",
     "FleeIfNotThreatened": true,
     "FleeRange": 15,
     "HardLeashDistance": 60,
