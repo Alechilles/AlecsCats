@@ -2,6 +2,12 @@
 
 All notable changes to **Alec's Cats!** will be documented in this file.
 
+## Unreleased
+
+Supports Hytale 0.7 and Hytale 0.8 (Update 8). Requires Alec's Tamework `>=5.10.0 <7.0.0`: Tamework 5.x on Hytale 0.7, Tamework 6.x on Hytale 0.8. Hytale 0.6 is no longer supported.
+
+- On Hytale 0.8, the Cat Box Cart no longer stops the server from starting.
+
 ## 2.2.0 - Companion Inspect - 2026-11-10
 
 - Requires Alec's Tamework! 5.10.0 or newer.

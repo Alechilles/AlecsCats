@@ -16,9 +16,9 @@
     }
   ],
   "Website": "",
-  "ServerVersion": ">=0.6.7 <0.8.0",
+  "ServerVersion": ">=0.7.0 <0.9.0 || >=0.8.0-pre.1 <0.8.0",
   "Dependencies": {
-    "Alechilles:Alec's Tamework!": ">=5.10.0 <6.0.0"
+    "Alechilles:Alec's Tamework!": ">=5.10.0 <7.0.0"
   },
   "OptionalDependencies": {
     "Alechilles:Alec's Nametags!": "*"
