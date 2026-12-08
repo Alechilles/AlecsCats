@@ -2,7 +2,7 @@
 
 All notable changes to **Alec's Cats!** will be documented in this file.
 
-## Unreleased
+## 2.3.0 - Update 8 Support - 2026-12-08
 
 Supports Hytale 0.7 and Hytale 0.8 (Update 8). Requires Alec's Tamework `>=5.10.0 <7.0.0`: Tamework 5.x on Hytale 0.7, Tamework 6.x on Hytale 0.8. Hytale 0.6 is no longer supported.
 
